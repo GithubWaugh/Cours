@@ -65,16 +65,29 @@ Créer sous *Windows* une structure de répertoires pour le projet. Les différe
             - `pont`
             - `rochers`
         - `set`
+            - *set_canyon.usd*
+            - *light_template.usd*
+            - `geo`
+                - *rocher_dup_points.usd*
+                - *buisson_dup_points.usd*
+                - etc.
         - `shots`
             - `sh_01`
+                - *sh_01.hip*
                 - `geo`
+                    - *sh_01_rbdsim.abc*
                 - `render`
+                    - `denoise`
             - `sh_02`
+                - *sh_02.hip*
                 - `geo`
                 - `render`
+                    - `denoise`
             - `sh_03`
+                - *sh_03.hip*
                 - `geo`
                 - `render`
+                    - `denoise`
 
 ## Asset USD avec *Component Builder*
 Construction d'assets à partir de modèles récupérés sur des sites internets proposant des éléments gratuits :
@@ -158,4 +171,6 @@ Instanciation de la végétation fixe et des rochers
 ### Assembly
 Génération du scenegraph
 ### Lighting
-
+### Rendering
+### Denoise
+## Da Vinci Resolve
